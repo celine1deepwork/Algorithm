@@ -1,0 +1,40 @@
+{
+  "name": "job-automation-playwright",
+  "version": "1.0.0",
+  "description": "Automated job application system using Playwright for Test Automation positions",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "ts-node src/main.ts",
+    "test": "playwright test",
+    "install-browsers": "playwright install",
+    "lint": "eslint src/**/*.ts",
+    "format": "prettier --write src/**/*.ts"
+  },
+  "keywords": [
+    "automation",
+    "job-application",
+    "playwright",
+    "linkedin",
+    "test-automation"
+  ],
+  "author": "Job Automation Bot",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0",
+    "eslint": "^8.54.0",
+    "prettier": "^3.1.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.3.0"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.40.0",
+    "commander": "^11.1.0",
+    "dotenv": "^16.3.0",
+    "winston": "^3.11.0"
+  }
+}
+
